@@ -34,6 +34,10 @@
 - 外壳已导出 SolidWorks 原生零件与 STL，修正版开窗尚未实物试装。
 - 局域网网页目前没有登录认证。天气请求使用签名，测试版暂未校验服务器证书。仓库中的 Wi-Fi 密码和天气密钥均为占位值。
 
+## 实机排查记录
+
+开发中对 USB 重连、分区容量、无线连接、中文字块和电子纸刷新逐项做了对照测试。详见[工程迭代与故障排查](docs/troubleshooting.md)，其中记录了现象、候选原因、验证方式和处理结果。
+
 ## 文件索引
 
 | 路径 | 内容 |
@@ -42,4 +46,5 @@
 | [`docs/power-and-budget.md`](docs/power-and-budget.md) | 材料预算与三种供电方案 |
 | [`firmware/desktop_eyes_sleep/`](firmware/desktop_eyes_sleep/) | 主固件，包含网页待办、对话框与整分钟状态切换 |
 | [`firmware/desktop_phone_web/`](firmware/desktop_phone_web/) | 静态人物版备用固件 |
+| [`docs/troubleshooting.md`](docs/troubleshooting.md) | 实机问题、排查假设和验证结果 |
 | [`case/`](case/) | 修正版前壳、配套后盖的 STL 和 SLDPRT |
